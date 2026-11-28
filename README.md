@@ -5,6 +5,13 @@ Petite appli Android qui relève ta position GPS et l'envoie en un geste
 avec les coordonnées exactes, l'adresse approximative, un lien Google Maps
 et une capture satellite de l'endroit.
 
+<p align="center">
+  <img src="docs/telephone.jpg" width="300" alt="Je suis ici sur téléphone">
+  &nbsp;&nbsp;
+  <img src="docs/montre.png" width="220" alt="Je suis ici sur Galaxy Watch">
+</p>
+<p align="center"><sub>Téléphone (position de démonstration) · Galaxy Watch (carte floutée)</sub></p>
+
 ## ⬇️ Télécharger
 
 **Sur ton téléphone Android, ouvre ce lien :**
