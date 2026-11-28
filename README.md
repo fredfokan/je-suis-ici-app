@@ -22,6 +22,11 @@ Ensuite : ouvre l'appli, attends le « LOCK », et touche le bouton de l'appli a
 
 > Android uniquement (Android 8 ou plus récent). Pas disponible sur iPhone.
 
+## ⌚ Galaxy Watch / Wear OS
+
+Une version montre relève ta position au poignet et l'envoie au téléphone, qui propose de la partager.
+Téléchargement et installation : https://github.com/fredfokan/je-suis-ici-wear
+
 ## Vie privée
 
 L'appli ne collecte rien et n'a pas de serveur : la position n'est envoyée qu'à la personne que tu choisis.
